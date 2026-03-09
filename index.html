@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===== SEO LOCAL ===== -->
+  <title>Barber Shop Roma | Barbería Profesional en Roma Norte, CDMX</title>
+  <meta name="description" content="Barber Shop Roma – Barbería profesional en el Mercado Roma, Roma Norte. Cortes modernos, fades, arreglo de barba y más. ⭐ 4.8 | +590 opiniones. Agenda por WhatsApp." />
+  <meta name="keywords" content="barbería Roma Norte, barber shop CDMX, corte de cabello Roma, Mercado Roma barbería, fade CDMX, barba arreglo, barbería profesional Ciudad de México" />
+  <meta name="author" content="Barber Shop Roma" />
+  <link rel="canonical" href="https://barbershoproma.mx/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Barber Shop Roma · Barbería Profesional CDMX" />
+  <meta property="og:description" content="Cortes modernos, estilo impecable y atención profesional. Ubicados en el Mercado Roma, Roma Norte. ⭐4.8 · +590 reseñas." />
+  <meta property="og:type" content="local.business" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=Cinzel:wght@400;600;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========================================
+       CURSOR PERSONALIZADO
+  ======================================== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ========================================
+       LOADER
+  ======================================== -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">BSR</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ========================================
+       NAVEGACIÓN
+  ======================================== -->
+  <nav id="navbar">
+    <a href="#" class="nav-brand">
+      <span class="brand-icon">✂</span>
+      <div>
+        <div class="brand-name">Barber Shop Roma</div>
+        <div class="brand-sub">Roma Norte · CDMX</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#opiniones">Opiniones</a></li>
+      <li><a href="#ubicacion">Ubicación</a></li>
+      <li>
+        <a href="https://wa.me/525567059057?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Barber%20Shop%20Roma"
+           target="_blank" class="nav-cta">
+          Reservar Cita
+        </a>
+      </li>
+    </ul>
+    <button class="burger" id="burgerBtn" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-overlay" id="mobileOverlay">
+    <button class="mobile-close" id="mobileClose">✕</button>
+    <nav class="mobile-nav">
+      <a href="#servicios" class="mob-link">Servicios</a>
+      <a href="#galeria" class="mob-link">Galería</a>
+      <a href="#opiniones" class="mob-link">Opiniones</a>
+      <a href="#ubicacion" class="mob-link">Ubicación</a>
+      <a href="https://wa.me/525567059057?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Barber%20Shop%20Roma"
+         target="_blank" class="mob-cta">Reservar por WhatsApp</a>
+    </nav>
+  </div>
+
+  <!-- ========================================
+       1. HERO
+  ======================================== -->
+  <section id="hero">
+    <!-- Fondo con overlay -->
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+
+    <!-- Líneas decorativas -->
+    <div class="hero-line hero-line-v left"></div>
+    <div class="hero-line hero-line-v right"></div>
+    <div class="hero-line hero-line-h top"></div>
+
+    <!-- Badge calificación -->
+    <div class="hero-badge" id="heroBadge">
+      <span class="badge-stars">★★★★★</span>
+      <span class="badge-score">4.8</span>
+      <span class="badge-sep">|</span>
+      <span class="badge-count">+590 reseñas</span>
+    </div>
+
+    <div class="hero-content">
+      <!-- Etiqueta superior -->
+      <div class="hero-label" id="heroLabel">
+        <span class="label-line"></span>
+        Barbería Profesional · Roma Norte
+        <span class="label-line"></span>
+      </div>
+
+      <!-- Título principal -->
+      <h1 class="hero-title" id="heroTitle">
+        <span class="title-line" data-text="BARBER">BARBER</span>
+        <span class="title-line accent" data-text="SHOP">SHOP</span>
+        <span class="title-line" data-text="ROMA">ROMA</span>
+      </h1>
+
+      <!-- Subtítulo -->
+      <p class="hero-sub" id="heroSub">
+        Cortes modernos, estilo impecable<br>y atención profesional.
+      </p>
+
+      <!-- CTAs -->
+      <div class="hero-btns" id="heroBtns">
+        <a href="https://wa.me/525567059057?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Barber%20Shop%20Roma"
+           target="_blank" class="btn-hero-primary">
+          <span class="btn-icon">💬</span>
+          Reservar por WhatsApp
+        </a>
+        <a href="#servicios" class="btn-hero-outline">
+          Ver Servicios
+          <span class="btn-arrow">→</span>
+        </a>
+      </div>
+
+      <!-- Indicador LGBTQ+ -->
+      <div class="hero-inclusive" id="heroInclusive">
+        <span>🏳️‍🌈</span> Espacio amigable LGBTQ+
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-track"><div class="scroll-thumb"></div></div>
+    </div>
+  </section>
+
+  <!-- ========================================
+       MARQUEE / TICKER
+  ======================================== -->
+  <div class="ticker-wrap" aria-hidden="true">
+    <div class="ticker-track">
+      <span>✂ CORTE CLÁSICO</span><span>·</span>
+      <span>✂ FADE MODERNO</span><span>·</span>
+      <span>✂ ARREGLO DE BARBA</span><span>·</span>
+      <span>✂ RASURADO TRADICIONAL</span><span>·</span>
+      <span>✂ CORTE + BARBA</span><span>·</span>
+      <span>✂ PERFILADO DE CEJAS</span><span>·</span>
+      <span>✂ CORTE CLÁSICO</span><span>·</span>
+      <span>✂ FADE MODERNO</span><span>·</span>
+      <span>✂ ARREGLO DE BARBA</span><span>·</span>
+      <span>✂ RASURADO TRADICIONAL</span><span>·</span>
+      <span>✂ CORTE + BARBA</span><span>·</span>
+      <span>✂ PERFILADO DE CEJAS</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- ========================================
+       2. SERVICIOS
+  ======================================== -->
+  <section id="servicios">
+    <div class="section-header reveal">
+      <div class="section-tag">— 02 Servicios</div>
+      <h2 class="section-title">Lo Que<br><em>Hacemos</em></h2>
+      <p class="section-desc">Cada servicio ejecutado con precisión y dedicación absoluta.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- Corte Clásico -->
+      <div class="service-card reveal delay-1">
+        <div class="service-img-wrap">
+          <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=600&auto=format&fit=crop&q=80"
+               alt="Corte clásico barbería Roma Norte" loading="lazy" />
+          <div class="service-img-overlay"></div>
+          <span class="service-num">01</span>
+        </div>
+        <div class="service-body">
+          <div class="service-icon">✂</div>
+          <h3 class="service-name">Corte Clásico</h3>
+          <p class="service-desc">Corte tradicional con tijera y máquina. Acabado limpio, líneas perfectas y estilo atemporal que nunca falla.</p>
+          <div class="service-footer">
+            <span class="service-price">$150–$200</span>
+            <a href="https://wa.me/525567059057?text=Hola%2C%20quiero%20agendar%20un%20Corte%20Cl%C3%A1sico"
+               target="_blank" class="service-btn">Agendar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fade Moderno -->
+      <div class="service-card reveal delay-2">
+        <div class="service-img-wrap">
+          <img src="https://images.unsplash.com/photo-1622287162716-f311baa1a2b8?w=600&auto=format&fit=crop&q=80"
+               alt="Fade moderno barbería Roma" loading="lazy" />
+          <div class="service-img-overlay"></div>
+          <span class="service-num">02</span>
+        </div>
+        <div class="service-body">
+          <div class="service-icon">⚡</div>
+          <h3 class="service-name">Fade Moderno</h3>
+          <p class="service-desc">Low fade, mid fade o high fade. Degradado impecable y transición perfecta con el estilo urbano que buscas.</p>
+          <div class="service-footer">
+            <span class="service-price">$200–$280</span>
+            <a href="https://wa.me/525567059057?text=Hola%2C%20quiero%20agendar%20un%20Fade%20Moderno"
+               target="_blank" class="service-btn">Agendar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Arreglo de Barba -->
+      <div class="service-card reveal delay-3">
+        <div class="service-img-wrap">
+          <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=600&auto=format&fit=crop&q=80"
+               alt="Arreglo de barba profesional" loading="lazy" />
+          <div class="service-img-overlay"></div>
+          <span class="service-num">03</span>
+        </div>
+        <div class="service-body">
+          <div class="service-icon">🪒</div>
+          <h3 class="service-name">Arreglo de Barba</h3>
+          <p class="service-desc">Perfilado, recorte y definición de contornos. Tu barba escultórica, bien definida y con la forma perfecta para tu rostro.</p>
+          <div class="service-footer">
+            <span class="service-price">$100–$150</span>
+            <a href="https://wa.me/525567059057?text=Hola%2C%20quiero%20agendar%20Arreglo%20de%20Barba"
+               target="_blank" class="service-btn">Agendar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rasurado Tradicional -->
+      <div class="service-card reveal delay-1">
+        <div class="service-img-wrap">
+          <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&auto=format&fit=crop&q=80"
+               alt="Rasurado tradicional con navaja" loading="lazy" />
+          <div class="service-img-overlay"></div>
+          <span class="service-num">04</span>
+        </div>
+        <div class="service-body">
+          <div class="service-icon">🔱</div>
+          <h3 class="service-name">Rasurado Tradicional</h3>
+          <p class="service-desc">Navaja recta, toalla caliente y espuma artesanal. La experiencia clásica de barbería que pocos lugares ofrecen hoy.</p>
+          <div class="service-footer">
+            <span class="service-price">$180–$220</span>
+            <a href="https://wa.me/525567059057?text=Hola%2C%20quiero%20agendar%20Rasurado%20Tradicional"
+               target="_blank" class="service-btn">Agendar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Corte + Barba -->
+      <div class="service-card reveal delay-2 featured">
+        <div class="service-img-wrap">
+          <img src="https://images.unsplash.com/photo-1534778356534-d3d45b6d56af?w=600&auto=format&fit=crop&q=80"
+               alt="Combo corte y barba completo" loading="lazy" />
+          <div class="service-img-overlay"></div>
+          <span class="service-num">05</span>
+          <div class="featured-badge">⭐ Más Pedido</div>
+        </div>
+        <div class="service-body">
+          <div class="service-icon">👑</div>
+          <h3 class="service-name">Corte + Barba</h3>
+          <p class="service-desc">El combo completo. Corte a tu gusto más arreglo de barba profesional. El servicio preferido de nuestros clientes.</p>
+          <div class="service-footer">
+            <span class="service-price">$280–$380</span>
+            <a href="https://wa.me/525567059057?text=Hola%2C%20quiero%20agendar%20el%20combo%20Corte%20%2B%20Barba"
+               target="_blank" class="service-btn">Agendar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Perfilado de Cejas -->
+      <div class="service-card reveal delay-3">
+        <div class="service-img-wrap">
+          <img src="https://images.unsplash.com/photo-1560869713-da86bd3e3a69?w=600&auto=format&fit=crop&q=80"
+               alt="Perfilado de cejas profesional" loading="lazy" />
+          <div class="service-img-overlay"></div>
+          <span class="service-num">06</span>
+        </div>
+        <div class="service-body">
+          <div class="service-icon">✦</div>
+          <h3 class="service-name">Perfilado de Cejas</h3>
+          <p class="service-desc">Definición y perfilado de cejas con navaja. El detalle que marca la diferencia en un look pulido y bien cuidado.</p>
+          <div class="service-footer">
+            <span class="service-price">$80–$120</span>
+            <a href="https://wa.me/525567059057?text=Hola%2C%20quiero%20agendar%20Perfilado%20de%20Cejas"
+               target="_blank" class="service-btn">Agendar</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================
+       3. GALERÍA
+  ======================================== -->
+  <section id="galeria">
+    <div class="section-header reveal">
+      <div class="section-tag">— 03 Portafolio</div>
+      <h2 class="section-title">Nuestro<br><em>Trabajo</em></h2>
+    </div>
+
+    <div class="gallery-masonry">
+      <div class="gal-item tall reveal">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&auto=format&fit=crop&q=80"
+             alt="Fade cut moderno CDMX" loading="lazy" />
+        <div class="gal-caption">Fade Moderno</div>
+      </div>
+      <div class="gal-item reveal delay-1">
+        <img src="https://images.unsplash.com/photo-1593702288056-f5834cfb4d8d?w=600&auto=format&fit=crop&q=80"
+             alt="Corte clásico barbería Roma" loading="lazy" />
+        <div class="gal-caption">Corte Clásico</div>
+      </div>
+      <div class="gal-item reveal delay-2">
+        <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a176?w=600&auto=format&fit=crop&q=80"
+             alt="Arreglo de barba profesional Roma Norte" loading="lazy" />
+        <div class="gal-caption">Arreglo Barba</div>
+      </div>
+      <div class="gal-item tall reveal delay-1">
+        <img src="https://images.unsplash.com/photo-1582095133179-bfd08e2fb6b8?w=800&auto=format&fit=crop&q=80"
+             alt="Rasurado navaja recta barbería" loading="lazy" />
+        <div class="gal-caption">Rasurado Navaja</div>
+      </div>
+      <div class="gal-item wide reveal delay-2">
+        <img src="https://images.unsplash.com/photo-1621607512022-6aecc4fed814?w=900&auto=format&fit=crop&q=80"
+             alt="Interior barbería profesional Roma" loading="lazy" />
+        <div class="gal-caption">Nuestro Espacio</div>
+      </div>
+      <div class="gal-item reveal delay-3">
+        <img src="https://images.unsplash.com/photo-1605497787653-4d4db9e7bfbe?w=600&auto=format&fit=crop&q=80"
+             alt="Detalle de corte fade urbano" loading="lazy" />
+        <div class="gal-caption">High Fade Detail</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================
+       4. OPINIONES
+  ======================================== -->
+  <section id="opiniones">
+    <div class="section-header reveal">
+      <div class="section-tag">— 04 Reseñas</div>
+      <h2 class="section-title">Lo Que<br><em>Dicen</em></h2>
+    </div>
+
+    <!-- Calificación general -->
+    <div class="rating-hero reveal">
+      <div class="rating-big">4.8</div>
+      <div class="rating-right">
+        <div class="rating-stars">★★★★★</div>
+        <div class="rating-count">Basado en +590 opiniones de Google</div>
+        <div class="rating-bars">
+          <div class="rbar"><span>5★</span><div class="rbar-track"><div class="rbar-fill" style="width:87%"></div></div><span>87%</span></div>
+          <div class="rbar"><span>4★</span><div class="rbar-track"><div class="rbar-fill" style="width:9%"></div></div><span>9%</span></div>
+          <div class="rbar"><span>3★</span><div class="rbar-track"><div class="rbar-fill short" style="width:4%"></div></div><span>4%</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cards de reseñas -->
+    <div class="reviews-track">
+      <div class="reviews-inner" id="reviewsInner">
+
+        <div class="review-card reveal delay-1">
+          <div class="rev-header">
+            <div class="rev-avatar" style="background:linear-gradient(135deg,#C9A84C,#8B6914)">RG</div>
+            <div>
+              <div class="rev-name">Ricardo G.</div>
+              <div class="rev-date">Hace 1 semana</div>
+            </div>
+            <div class="rev-google">G</div>
+          </div>
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-text">"El mejor fade que me han hecho en CDMX. Llegué sin cita y me atendieron de inmediato. El ambiente dentro del Mercado Roma es increíble. Ya es mi barbería de cabecera."</p>
+        </div>
+
+        <div class="review-card reveal delay-2">
+          <div class="rev-header">
+            <div class="rev-avatar" style="background:linear-gradient(135deg,#555,#222)">JM</div>
+            <div>
+              <div class="rev-name">Jorge M.</div>
+              <div class="rev-date">Hace 2 semanas</div>
+            </div>
+            <div class="rev-google">G</div>
+          </div>
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-text">"El rasurado tradicional con navaja fue una experiencia única. Profesional, limpio y relajante. El detalle con la toalla caliente marca la diferencia. Definitivamente regreso."</p>
+        </div>
+
+        <div class="review-card reveal delay-3">
+          <div class="rev-header">
+            <div class="rev-avatar" style="background:linear-gradient(135deg,#8B4513,#5C2E07)">DL</div>
+            <div>
+              <div class="rev-name">Diego L.</div>
+              <div class="rev-date">Hace 3 semanas</div>
+            </div>
+            <div class="rev-google">G</div>
+          </div>
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-text">"Fui con mi novio y los dos salimos felicísimos. El ambiente es súper amigable e inclusivo. Los cortes quedaron impecables y el precio es muy justo para la calidad. ¡Muy recomendado!"</p>
+        </div>
+
+        <div class="review-card reveal delay-1">
+          <div class="rev-header">
+            <div class="rev-avatar" style="background:linear-gradient(135deg,#1a6b3c,#0d4025)">AL</div>
+            <div>
+              <div class="rev-name">Alejandro L.</div>
+              <div class="rev-date">Hace 1 mes</div>
+            </div>
+            <div class="rev-google">G</div>
+          </div>
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-text">"Pedí el combo corte + barba y quedé muy contento. El barbero fue muy preciso con los contornos de mi barba y el corte quedó exactamente como quería. Ubicación perfecta en el Mercado Roma."</p>
+        </div>
+
+        <div class="review-card reveal delay-2">
+          <div class="rev-header">
+            <div class="rev-avatar" style="background:linear-gradient(135deg,#2c3e7a,#1a254d)">CM</div>
+            <div>
+              <div class="rev-name">Carlos M.</div>
+              <div class="rev-date">Hace 5 días</div>
+            </div>
+            <div class="rev-google">G</div>
+          </div>
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-text">"Llevo 6 meses viniendo cada quincena. Siempre consistente, siempre profesional. El high fade que hacen aquí no lo he visto igual en ningún otro lugar de la colonia. 10/10 sin dudar."</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================
+       5. RESERVA CTA SECTION
+  ======================================== -->
+  <section id="reserva">
+    <div class="cta-inner reveal">
+      <div class="cta-deco">✂</div>
+      <div class="cta-tag">— Agenda tu Cita</div>
+      <h2 class="cta-title">Tu Próximo<br><em>Look</em> Te Espera</h2>
+      <p class="cta-sub">
+        Agenda en segundos por WhatsApp. Sin formularios, sin esperas.<br>
+        Solo tú, tu estilo y nuestros barberos.
+      </p>
+      <a href="https://wa.me/525567059057?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Barber%20Shop%20Roma"
+         target="_blank" class="cta-btn">
+        <span class="cta-btn-icon">💬</span>
+        Reservar Cita por WhatsApp
+        <span class="cta-btn-arrow">→</span>
+      </a>
+      <div class="cta-info">
+        <span>📍 Mercado Roma, Roma Norte</span>
+        <span>·</span>
+        <span>🕐 Abierto hasta las 8 PM</span>
+        <span>·</span>
+        <span>⭐ 4.8 · +590 reseñas</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================
+       6. UBICACIÓN
+  ======================================== -->
+  <section id="ubicacion">
+    <div class="section-header reveal">
+      <div class="section-tag">— 06 Encuéntranos</div>
+      <h2 class="section-title">¿Dónde<br><em>Estamos?</em></h2>
+    </div>
+
+    <div class="location-grid">
+      <div class="location-info reveal-left">
+        <div class="loc-block">
+          <div class="loc-icon">📍</div>
+          <div>
+            <div class="loc-label">Dirección</div>
+            <div class="loc-value">
+              Calle Querétaro 225<br>
+              Roma Norte, Cuauhtémoc<br>
+              Interior Mercado Roma, 1er Piso<br>
+              Ciudad de México
+            </div>
+          </div>
+        </div>
+        <div class="loc-block">
+          <div class="loc-icon">📞</div>
+          <div>
+            <div class="loc-label">Teléfono / WhatsApp</div>
+            <div class="loc-value">
+              <a href="tel:5567059057">55 6705 9057</a>
+            </div>
+          </div>
+        </div>
+        <div class="loc-block">
+          <div class="loc-icon">🕐</div>
+          <div>
+            <div class="loc-label">Horario</div>
+            <div class="loc-value">
+              Lunes – Sábado · 10:00 AM – 8:00 PM<br>
+              Domingo · 11:00 AM – 7:00 PM
+            </div>
+          </div>
+        </div>
+        <div class="loc-block">
+          <div class="loc-icon">🏳️‍🌈</div>
+          <div>
+            <div class="loc-label">Ambiente</div>
+            <div class="loc-value">Espacio seguro y amigable LGBTQ+</div>
+          </div>
+        </div>
+        <div class="loc-ctas">
+          <a href="https://wa.me/525567059057?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Barber%20Shop%20Roma"
+             target="_blank" class="btn-primary">💬 Agendar por WhatsApp</a>
+          <a href="https://maps.google.com/?q=Mercado+Roma+Calle+Querétaro+225+Roma+Norte+CDMX"
+             target="_blank" class="btn-outline">🗺 Cómo Llegar</a>
+        </div>
+      </div>
+
+      <div class="map-container reveal-right">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3763.0!2d-99.165!3d19.4195!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1ff7d3a2cdf7f%3A0x5d3b9e6c3e8d6f!2sMercado%20Roma%2C%20Qu%C3%A9r%C3%A9taro%20225%2C%20Roma%20Nte.%2C%20Cuauht%C3%A9moc%2C%2006700%20Ciudad%20de%20M%C3%A9xico%2C%20CDMX!5e0!3m2!1ses!2smx!4v1700000000000"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Ubicación Barber Shop Roma en Mercado Roma">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================
+       FOOTER
+  ======================================== -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="brand-icon large">✂</span>
+          <div>
+            <div class="footer-name">Barber Shop Roma</div>
+            <div class="footer-sub">Barbería Profesional · CDMX</div>
+          </div>
+        </div>
+        <p class="footer-tagline">Cortes modernos, estilo impecable y atención profesional en el corazón de Roma Norte.</p>
+        <div class="footer-rating">
+          <span class="stars-gold">★★★★★</span>
+          <span>4.8 · +590 reseñas Google</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-col-title">Servicios</div>
+        <ul>
+          <li><a href="#servicios">Corte Clásico</a></li>
+          <li><a href="#servicios">Fade Moderno</a></li>
+          <li><a href="#servicios">Arreglo de Barba</a></li>
+          <li><a href="#servicios">Rasurado Tradicional</a></li>
+          <li><a href="#servicios">Corte + Barba</a></li>
+          <li><a href="#servicios">Perfilado de Cejas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-col-title">Contacto</div>
+        <ul>
+          <li><a href="tel:5567059057">55 6705 9057</a></li>
+          <li><a href="https://wa.me/525567059057" target="_blank">WhatsApp</a></li>
+          <li>Calle Querétaro 225</li>
+          <li>Mercado Roma 1er Piso</li>
+          <li>Roma Norte, CDMX</li>
+        </ul>
+        <div class="footer-hours">
+          <div class="footer-col-title" style="margin-top:1.5rem">Horario</div>
+          <p>Lun – Sáb: 10 AM – 8 PM</p>
+          <p>Dom: 11 AM – 7 PM</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2024 Barber Shop Roma · Todos los derechos reservados</span>
+      <span class="footer-inclusive">🏳️‍🌈 Espacio amigable LGBTQ+</span>
+    </div>
+  </footer>
+
+  <!-- ========================================
+       BOTONES FLOTANTES
+  ======================================== -->
+  <div class="float-btns">
+    <a href="https://wa.me/525567059057?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Barber%20Shop%20Roma"
+       target="_blank" class="fab fab-wa" aria-label="WhatsApp">
+      <span class="fab-icon">💬</span>
+      <span class="fab-label">Reservar</span>
+    </a>
+    <a href="tel:5567059057" class="fab fab-call" aria-label="Llamar">
+      <span class="fab-icon">📞</span>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
